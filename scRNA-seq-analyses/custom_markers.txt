@@ -1,0 +1,94 @@
+# custom_markers.txt - marker panel used by Scripts 3, 5 and 6
+# One gene per line. A line '# <number> <name>' starts a section; Script 6 uses the section numbers.
+# Genes absent from the 10x Flex probe set are skipped.
+
+# 1  PP — proliferating progenitors
+MKI67
+TOP2A
+PCNA
+UBE2C
+CENPF
+# 2  NPC — neural progenitors
+SOX2
+PAX6
+NES
+VIM
+HES1
+HES5
+# 3  ARG — apical radial glia
+FABP7
+PROM1
+# 4  ACO — apical complex / polarity
+PARD3
+PRKCZ
+TJP1
+ARL13B
+# 5  OBRG — outer/basal radial glia
+HOPX
+FAM107A
+TNC
+LIFR
+# 6  IPC — intermediate progenitors
+EOMES
+NEUROG2
+HES6
+ASCL1
+# 7  ENP — early / newborn neurons
+DCX
+NEUROD1
+NEUROD2
+STMN2
+TUBB3
+MAP2
+# 8  IN / GN — immature & general neurons
+ELAVL3
+ELAVL4
+RBFOX3
+SNAP25
+SYT1
+# 9  EDLCN — early deep-layer cortical neurons
+TBR1
+BCL11B
+FEZF2
+TLE4
+# 10 CAJAL — Cajal-Retzius cells
+RELN
+LAMP5
+CALB2
+CXCL14
+# 11 DFCI — dorsal forebrain / regional identity
+FOXG1
+EMX1
+EMX2
+LHX2
+OTX2
+# 13 Neuroepithelium / transition (tNE)
+ZEB2
+LIX1
+PLAGL1
+CDH2
+# 14 Endogenous SHROOM3
+#    (the transgene is mouse Shroom3-DHFR and is not targeted by the human Flex probes)
+SHROOM3
+# 15 Ventral forebrain / non-cortical telencephalon
+NKX2-1
+DLX2
+GSX2
+# 16 Diencephalon / mid-hindbrain
+RSPO3
+TCF7L2
+EN2
+GBX2
+HOXB2
+# 17 Off-target lineages
+TTR
+SOX10
+FOXD3
+COL1A2
+DCN
+VSX2
+RAX
+# 18 Cellular stress / glycolysis
+BNIP3
+PGK1
+VEGFA
